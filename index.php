@@ -11,6 +11,7 @@ if (!isset($_SESSION['perpus'])) {
     $perpus->tambahBuku(new Buku('Bumi Manusia', 'Pramoedya Ananta Toer', 'Novel', 3));
     $perpus->tambahBuku(new Buku('Algoritma dan Pemrograman', 'Rinaldi Munir', 'Pelajaran', 1));
     $perpus->tambahBuku(new Buku('Kamus Besar Bahasa Indonesia', 'Tim Redaksi', 'Referensi', 1));
+    $perpus->tambahBuku(new Buku('National Geographic', 'National Geographic Society', 'Majalah', 2));
     $_SESSION['perpus'] = $perpus;
 }
 $perpus = $_SESSION['perpus'];
@@ -102,6 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <select name="kategori" class="form-select">
                                 <option>Novel</option>
                                 <option>Pelajaran</option>
+                                <option>Majalah</option>
                                 <option>Referensi</option>
                             </select>
                         </div>

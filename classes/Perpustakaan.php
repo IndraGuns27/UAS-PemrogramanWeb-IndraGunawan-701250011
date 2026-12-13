@@ -74,6 +74,9 @@ class Perpustakaan
             case 'Novel':
                 $tarif = 1000;
                 break;
+            case 'Majalah':
+                $tarif = 3000;
+                break;
             case 'Pelajaran':
                 $tarif = 2000;
                 break;
