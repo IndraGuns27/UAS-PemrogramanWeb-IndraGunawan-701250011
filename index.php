@@ -127,7 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <h4 class="mt-5">Daftar Buku</h4>
     <table class="table table-bordered bg-white">
         <thead class="table-dark">
-            <tr><th>No</th><th>Judul</th><th>Penulis</th><th>Kategori</th><th>Stok</th></tr>
+            <tr><th>No</th><th>Judul</th><th>Penulis</th><th>Kategori</th><th>Stok</th><th>Penerbit</th></tr>
         </thead>
         <tbody>
             <?php $no = 1; foreach ($perpus->getDaftarBuku() as $buku): ?>
@@ -137,6 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <td><?= htmlspecialchars($buku->getPenulis()) ?></td>
                     <td><?= htmlspecialchars($buku->getKategori()) ?></td>
                     <td><?= $buku->getStok() ?></td>
+                    <td><?= htmlspecialchars($buku->getPenerbit()) ?></td>
                 </tr>
             <?php endforeach; ?>
         </tbody>
