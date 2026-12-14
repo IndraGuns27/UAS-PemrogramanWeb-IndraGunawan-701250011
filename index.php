@@ -6,12 +6,12 @@ session_start();
 // Siapkan data awal sekali saja
 if (!isset($_SESSION['perpus'])) {
     $perpus = new Perpustakaan();
-    $perpus->tambahBuku(new Buku('Laskar Pelangi', 'Andrea Hirata', 'Novel', 3));
-    $perpus->tambahBuku(new Buku('Pemrograman PHP', 'Budi Raharjo', 'Pelajaran', 2));
-    $perpus->tambahBuku(new Buku('Bumi Manusia', 'Pramoedya Ananta Toer', 'Novel', 3));
-    $perpus->tambahBuku(new Buku('Algoritma dan Pemrograman', 'Rinaldi Munir', 'Pelajaran', 1));
-    $perpus->tambahBuku(new Buku('Kamus Besar Bahasa Indonesia', 'Tim Redaksi', 'Referensi', 1));
-    $perpus->tambahBuku(new Buku('National Geographic', 'National Geographic Society', 'Majalah', 2));
+    $perpus->tambahBuku(new Buku('Laskar Pelangi', 'Andrea Hirata', 'Novel', 3, 'Bentang Pustaka'));
+    $perpus->tambahBuku(new Buku('Pemrograman PHP', 'Budi Raharjo', 'Pelajaran', 2, 'Informatika'));
+    $perpus->tambahBuku(new Buku('Bumi Manusia', 'Pramoedya Ananta Toer', 'Novel', 3, 'Gramedia'));
+    $perpus->tambahBuku(new Buku('Algoritma dan Pemrograman', 'Rinaldi Munir', 'Pelajaran', 1, 'Informatika'));
+    $perpus->tambahBuku(new Buku('Kamus Besar Bahasa Indonesia', 'Tim Redaksi', 'Referensi', 1, 'Bentang Pustaka'));
+    $perpus->tambahBuku(new Buku('National Geographic', 'National Geographic Society', 'Majalah', 2, 'National Geographic Society'));
     $_SESSION['perpus'] = $perpus;
 }
 $perpus = $_SESSION['perpus'];

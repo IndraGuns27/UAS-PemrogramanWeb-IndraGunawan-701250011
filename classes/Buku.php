@@ -1,18 +1,19 @@
 <?php
-class Buku 
+class Buku
 {
     private string $judul;
     private string $penulis;
     private string $kategori;
     private int $stok;
-    private string $penerbit
+    private string $penerbit;
 
-    public function __construct(string $judul, string $penulis, string $kategori, int $stok)
+    public function __construct(string $judul, string $penulis, string $kategori, int $stok, string $penerbit)
     {
         $this->judul = $judul;
         $this->penulis = $penulis;
         $this->kategori = $kategori;
         $this->setStok($stok);
+        $this->penerbit = $penerbit;
     }
 
     public function getJudul(): string { return $this->judul; }
@@ -20,6 +21,7 @@ class Buku
     public function getKategori(): string { return $this->kategori; }
     public function getStok(): int { return $this->stok; }
     public function getPenerbit(): string { return $this->penerbit; }
+
     public function setStok(int $stok): void
     {
         // Validasi: stok tidak boleh negatif
